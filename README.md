@@ -62,19 +62,21 @@ cd ~/CTF
 Clone the repository:
 
 ```bash
-git clone https://github.com/Charicha56/Charicha56.git
+git clone https://github.com/Charicha56/charicha56cryptoanlyser.git
 ```
 
 Enter the project directory:
 
 ```bash
-cd Charicha56
+cd Charicha56cryptoanlyser
 ```
 
 Check the project files:
 
 ```bash
 ls -la
+unzip Charicha56.zip 
+cd Charicha56
 ```
 
 ---
@@ -97,7 +99,7 @@ source .venv/bin/activate
 
 Your terminal should now display `(.venv)`.
 
-### Step 3: Install the project
+### Step 3: Install the tool
 
 ```bash
 pip install --upgrade pip
@@ -426,41 +428,11 @@ source .venv/bin/activate
 
 ---
 
-# 10. Project Structure
 
-```text
-Charicha56/
-│
-├── charicha56/
-│   ├── __init__.py
-│   ├── main.py
-│   ├── cli.py
-│   │
-│   ├── detectors/
-│   │   ├── encoding.py
-│   │   ├── hashing.py
-│   │   ├── encryption.py
-│   │   └── filetype.py
-│   │
-│   ├── analyzers/
-│   │   ├── entropy.py
-│   │   ├── signatures.py
-│   │   └── metadata.py
-│   │
-│   └── utils/
-│       ├── file_reader.py
-│       └── output.py
-│
-├── tests/
-├── README.md
-├── requirements.txt
-├── setup.py
-└── .gitignore
-```
 
 ---
 
-# 11. Purpose
+# 10. Purpose
 
 charicha56 is intended for:
 
@@ -475,7 +447,7 @@ It is an analysis assistant, not a replacement for dedicated forensic, cryptogra
 
 ---
 
-# 12. Disclaimer
+# 11. Disclaimer
 
 This project is intended for educational purposes, cybersecurity research, digital forensics, and authorized security testing.
 
@@ -491,6 +463,8 @@ Cryptographic Analysis Toolkit
 
 GitHub: https://github.com/Charicha56
 linkedln:https://www.linkedin.com/in/charicha56/
+contact +255682394095
+email: nyamhangcharich.5625@gmail.com
 
 ---
 
